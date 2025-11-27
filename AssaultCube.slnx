@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AssaultCube.vcxproj" Id="4642d63d-a289-4d46-a113-ce520ac43a7e" />
+</Solution>
